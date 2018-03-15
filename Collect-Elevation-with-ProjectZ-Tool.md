@@ -1,5 +1,4 @@
-Since  ArcGIS Pro 1.4 release, ArcGIS support the transformation of height values between vertical coordinate systems. This is useful for the users who are interesting in vertical component of geometry, like water utility users. We can expand the user of this capability into Collector users via ProjectZ (https://github.com/Esri/collector-tools/blob/master/CollectorUtils/project_z.md) geoprocessing tool
-
+Since the ArcGIS Pro 1.4 release, ArcGIS supports the transformation of height values between vertical coordinate systems. This is useful for the users who are interested in the vertical component of geometry, like water utility users. We can expand the users of this capability into Collector users via ProjectZ (https://github.com/Esri/collector-tools/blob/master/CollectorUtils/project_z.md) geoprocessing tool.
 
 ProjectZ tool is a custom tool built on top of Project tool (https://pro.arcgis.com/en/pro-app/tool-reference/data-management/project.htm), which exposes this vertical datum transformation capability. It can run on ArcGIS Pro.
 

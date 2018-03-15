@@ -1,10 +1,10 @@
-Since the ArcGIS Pro 1.4 release, ArcGIS supports the transformation of height values between vertical coordinate systems. This is useful for the users who are interested in the vertical component of geometry, like water utility users. We can expand the users of this capability into Collector users via ProjectZ (https://github.com/Esri/collector-tools/blob/master/CollectorUtils/project_z.md) geoprocessing tool.
+Since the ArcGIS Pro 1.4 release, ArcGIS supports the transformation of height values between vertical coordinate systems. This is useful for users who are interested in the vertical component of geometry, like water utility users. We can expand the users of this capability into Collector users via ProjectZ (https://github.com/Esri/collector-tools/blob/master/CollectorUtils/project_z.md) geoprocessing tool.
 
-ProjectZ tool is a custom tool built on top of Project tool (https://pro.arcgis.com/en/pro-app/tool-reference/data-management/project.htm), which exposes this vertical datum transformation capability. It can run on ArcGIS Pro.
+ProjectZ tool is a custom tool built on top of the Project tool (https://pro.arcgis.com/en/pro-app/tool-reference/data-management/project.htm), which exposes the vertical datum transformation capability. It runs in ArcGIS Pro.
 
 Note: Some vertical datum transformations requires additional setup - ArcGIS Coordinate Systems Data setup. It contains the data files required for the GEOCON transformation method and vertical transformation files for the United States (VERTCON and GEOID12B) and the world (EGM2008). ArcGIS Pro has its individual ArcGIS Coordinate Systems Data setup. 
 
-The idea of collecting high precision elevations with ProjectZ tool is to collect height above ellipsoid value as point feature attribute and then "post-process" those attributes value with ProjectZ tool using latest vertical datum transformation in ArcGIS Pro. 
+The idea of collecting high precision elevations with ProjectZ tool is to collect the height above ellipsoid value as a point feature attribute and then "post-process" those attributes value with ProjectZ tool using the latest vertical datum transformation in ArcGIS Pro. 
 
 We use ArcGIS Pro 1.4 to demonstrate this workflow. Just make sure you have installed ArcGIS Coordinate System Data setup. 
 

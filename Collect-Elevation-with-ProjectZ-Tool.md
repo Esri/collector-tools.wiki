@@ -12,6 +12,7 @@ We use ArcGIS Pro 1.4 to demonstrate this workflow. Just make sure you have inst
 Let’s assume you have collected point feature class with GNSS metadata (check http://doc.arcgis.com/en/collector/android/create-maps/gps-config-metadata-storage.htm for additional help) and you collect using correction service based on NAD83 2011 coordinate system. The receivers output positions based on NAD83 2011. Then Latitude/Longitude/Altitude on GNSS metadata, which are raw data from GNSS receiver, are based on NAD83 2011. 
 
 Download Collector-Tools (https://github.com/Esri/collector-tools) and open ProjectZ geoprocessing tool in ArcGIS Pro. 
+
 ![image](https://user-images.githubusercontent.com/19719166/37478653-0e8b02a6-2838-11e8-9a92-55cf38127ecc.png)
 
 Select your collected feature class as “Input Features”, and “Input Coordinate System” is the correction service coordinate system. I use NAD83 2011 base station, thus “Input Coordinate System” is NAD 1983 2011 for both XY and Z. For Z value, NAD 1983 2011 is ellipsoidal-based vertical datum.

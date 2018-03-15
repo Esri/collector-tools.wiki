@@ -4,6 +4,8 @@ ProjectZ tool is a custom tool built on top of the Project tool (https://pro.arc
 
 Note: Some vertical datum transformations requires additional setup - ArcGIS Coordinate Systems Data setup. It contains the data files required for the GEOCON transformation method and vertical transformation files for the United States (VERTCON and GEOID12B) and the world (EGM2008). ArcGIS Pro has its individual ArcGIS Coordinate Systems Data setup. 
 
+Note: Vertical datum transformations require files that aren't installed with ArcGIS Pro. Download and install the ArcGIS Coordinate Systems Data setup through [My Esri](https://my.esri.com) if you haven't already. It contains the data files required for the GEOCON transformation method and vertical transformation files for the United States (VERTCON and GEOID12B) and the world (EGM2008).
+
 The idea of collecting high precision elevations with ProjectZ tool is to collect the height above ellipsoid value as a point feature attribute and then "post-process" those attributes value with ProjectZ tool using the latest vertical datum transformation in ArcGIS Pro. 
 
 We use ArcGIS Pro 1.4 to demonstrate this workflow. Just make sure you have installed ArcGIS Coordinate System Data setup. 

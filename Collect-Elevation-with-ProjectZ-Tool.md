@@ -12,22 +12,22 @@ Let's assume you have collected a point feature class with GNSS metadata (check 
 
 Download Collector-Tools (https://github.com/Esri/collector-tools) and open ProjectZ geoprocessing tool in ArcGIS Pro. 
 
-![image](https://user-images.githubusercontent.com/19719166/37478653-0e8b02a6-2838-11e8-9a92-55cf38127ecc.png)
+<img src="https://user-images.githubusercontent.com/19719166/37478653-0e8b02a6-2838-11e8-9a92-55cf38127ecc.png" width="240">
+
 
 Select your collected feature class as "Input Features", and "Input Coordinate System" is the correction service coordinate system. I use NAD83 2011 base station, thus "Input Coordinate System" is NAD 1983 2011 for both X, Y, and Z. For Z value, NAD 1983 2011 is an ellipsoidal-based vertical datum.
  
-![image](https://user-images.githubusercontent.com/19719166/37478737-49189726-2838-11e8-9d99-3fad0aad1cf1.png)
-
+<img src="https://user-images.githubusercontent.com/19719166/37478737-49189726-2838-11e8-9d99-3fad0aad1cf1.png" width="240">
 
 X-value, Y-value, and Z-value are auto-populated from the GNSS metadata fields.
 
 Then you select the location of the output feature class you would like to save as "Output Features" and select its "Output Coordinate System". If you are interested in elevation, the coordinate is not based on ellipsoidal. It is a gravity-based vertical datum. NAVD 1988 is selected. 
 
-![image](https://user-images.githubusercontent.com/19719166/37478761-5a1e871a-2838-11e8-908f-df73ef0ab7b1.png)
+<img src="https://user-images.githubusercontent.com/19719166/37478761-5a1e871a-2838-11e8-908f-df73ef0ab7b1.png" width="360">
 
 Geographic Transformation is auto-populated with geoid12b model. Here is the final configuration of ProjectZ tool:  
 
-![image](https://user-images.githubusercontent.com/19719166/37478788-68411cb8-2838-11e8-98ba-2d23b169a901.png)
+<img src="https://user-images.githubusercontent.com/19719166/37478788-68411cb8-2838-11e8-98ba-2d23b169a901.png" width="360">
 
 Run the tool. The output database has a Z-enabled feature class with vertical datum NAVD 1988. The elevation is shown as the Z-value of the geometry. The Latitude, Longitude, and Altitude attribute values are left as the raw data.  
  
